@@ -60,11 +60,58 @@ nav a{
     height:786px;
     max-width:1551px;
     border:2px solid red;
-    background-image: url(assets/banner.jpg);
+    background-image:radial-gradient(
+    ellipse at bottom left, 
+      rgba(0, 0, 0, 0.95) 0%, 
+      rgba(0, 0, 0, 0.8) 35%, 
+      rgba(0, 0, 0, 0) 75% ),url(assets/banner.jpg);
     background-size: cover;
     background-position: center;
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 html{
     overscroll-behavior-y:none ;
+    overscroll-behavior-x:none ;
+
 } 
+.banner h1{
+    font-family: 'Inter';
+    color:#FFFFFF;
+    line-height: 80px;
+    height:95px;
+    max-width:959px;
+    font-size: 80px;
+    margin-top:136px;
+    font-weight:bold;
+}
+.banner p{
+    color:#FFFFFF;
+    max-width:829px;
+    height: 108px;
+    line-height:24px;
+    font-size:22px;
+    margin-top:16px;
+    padding:0 20px;
+    font-family:'Inter';
+    font-weight: 300;
+    opacity:0.9;
+    
+    
+}
+.banner button{
+    color:#FFFFFF;
+    background-color: #1D4ED8;
+    margin-top:278px;
+    border: none;
+    height:74px;
+    width:282px;
+    font-size:24px;
+    font-family: 'Inter';
+    font-weight: 700;
+    border-radius: 10px;
+}
