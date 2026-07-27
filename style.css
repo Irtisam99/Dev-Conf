@@ -59,7 +59,6 @@ nav a{
 .banner{
     height:786px;
     max-width:1551px;
-    border:2px solid red;
     background-image:radial-gradient(
     ellipse at bottom left, 
       rgba(0, 0, 0, 0.95) 0%, 
@@ -114,4 +113,278 @@ html{
     font-family: 'Inter';
     font-weight: 700;
     border-radius: 10px;
+}
+.speakers{
+    height:1322px;
+    max-width:1551px;
+    display: flex;
+    justify-content: center;
+
+}
+.htwo{
+    height:1279px;
+    width: 1440px;
+}
+.speakers h2{
+    height: 65px;
+    max-width: 900px;
+    text-align: center;
+    font-size:56px;
+    color:#000102;
+    margin:0 auto;
+    margin-top:80px;
+    font-family: 'Inter';
+    font-weight:600;
+    line-height: 65px;
+}
+.persons{
+    height:1088px;
+    width:1321px;
+    margin:0 auto;
+    margin-top:56px;
+    padding-bottom:136px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:32px;
+
+}
+.speaker-card{
+    border:1px solid #E5E7EB;
+    border-radius: 12px;
+    height:460px;
+    width:644px;
+    background-color: #FFFFFF;
+}
+.speaker-card img{
+    display: block;
+    height:324px;
+    width:642px;
+    object-fit: cover;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+}
+
+.speaker-info{
+    height:131px ;
+    width:642px;
+    padding:24px 24px;
+    text-align: left;
+}
+.speaker-category{
+    font-size: 12px;
+    color:#2563EB;
+    font-weight: 600;
+    font-family: 'Inter';
+    margin-bottom:8px;
+    line-height: 18px;
+}
+.speaker-card h3{
+    font-size:20px;
+    line-height: 27.5px;
+    font-family: 'Inter';
+    color:#0D1B2A;
+    font-weight: 700;
+    margin-bottom: 8px;;
+
+
+}
+.speaker-role{
+    font-size:14px;
+    color:#575757;
+    font-family: 'Inter';
+    font-weight: 400;
+    line-height: 21px;
+}
+.plans{
+    height:718px;
+    max-width: 1551px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.plans .in-plans{
+    width:1440px;
+    height: 668px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.hplan{
+    height:96px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:12px;
+}
+.card-plans{
+    height:492px;
+    width: 1320px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.container-plans{
+    height: 444px;
+    width: 1160px;
+    display: flex;
+    gap:24px;
+    justify-content: space-between;
+}
+
+.hplan>h2{
+    height:60px;
+    width: 406px;
+    font-size: 48px;
+    line-height: 60px;
+    color:#0D1B2A;
+    font-weight: bold;
+    font-family: 'Inter';
+}
+.hplan>p{
+    height:24px;
+    width: 303px;
+    color:#575757;
+    line-height: 24px;
+    font-size: 16px;
+    font-weight:300;
+    font-family: 'Inter';
+}
+.main-plans{
+    border: 1px solid #E5E7EB;
+    width: 370.66px;
+    height: 444px;
+    border-radius: 12px;
+    background-color:#FFFFFF ;
+    padding:32px 32px;
+
+}
+.standard{
+    background-color:#0D1B2A ;
+    border:1px solid #0D1B2A;
+}
+.team{
+    background-color:#F8F9FB ;
+}
+
+.main-plans .p-option{
+    height: 20px;
+    width: 304px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter';
+    color:#888888;
+    margin-bottom:8px;
+    line-height: 19.5px;
+
+}
+.standard .p-option{
+    color:#93C5FD;
+}
+.main-plans .p-price{
+    height: 52px;
+    width: 304px;
+    font-size: 44px;
+    font-weight: 700;
+    font-family: 'Inter';
+    color:#0D1B2A;
+    line-height: 44px;
+
+}
+.standard .p-price{
+    color:#FFFFFF;
+}
+.main-plans .p-amount{
+    height: 24px;
+    width: 304px;
+    font-size: 13px;
+    font-weight: 400;
+    font-family: 'Inter';
+    color:#888888;
+    line-height: 19.5px;
+}
+.standard .p-amount{
+    color:#FFFFFF;
+}
+.main-plans hr{
+    border: none;
+    background-color:#E5E7EB;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 1px;
+    width: 304px;
+}
+.standard hr{
+    background-color:#FFFFFF;
+    opacity: 10%;
+}
+
+.main-plans ul{
+    height: 176px;
+    width: 304px;
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    margin-bottom: 20px;
+}
+.main-plans ul li{
+    height: 21px;
+    width: 304px;
+    font-size: 14px;
+    font-weight: 300px;
+    line-height: 21px;
+    color:#333333;
+    font-family: 'Inter';
+}
+.standard ul li{
+    color:#FFFFFF;
+    opacity: 0.8;
+}
+.main-plans li::marker{
+    color:#2563EB;
+}
+.standard li::marker{
+    color:#60A5FA;
+}
+.main-plans button{
+    width: 304px;
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #2563EB; 
+    background-color: #FFFFFF;
+    color:#2563EB;
+    font-size: 14px ;
+    font-weight: 600;
+    line-height: 21px;
+    font-family: 'Inter';
+    padding:11px 0;
+
+   
+}
+.standard button{
+    width: 304px;
+    height: 45px;
+    border-radius: 8px;
+    background-color: #2563EB;
+    color:#FFFFFF;
+    font-size: 14px ;
+    font-weight: 600;
+    line-height: 21px;
+    font-family: 'Inter';
+   
+}
+.team button{
+    width: 304px;
+    height: 45px;
+    border-radius: 8px;
+    background-color: #F8F9FB;
+    color:#0D1B2A;
+    font-size: 14px ;
+    font-weight: 600;
+    line-height: 21px;
+    font-family: 'Inter';
+    border: 1px solid #0D1B2A; 
+
+   
 }
