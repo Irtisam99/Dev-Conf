@@ -533,3 +533,31 @@ html{
     font-family: 'Inter';
     padding:20px 30px;
 }
+.footer{
+    height:145px;
+    max-width: 1551px;
+    background-color: #0D1B2A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foot-content{
+    width:13201px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    color:#FFFFFF;
+    opacity: 50%;
+    margin-left: 116px;
+    margin-right: 116px;
+}
+.left-cont,.right-cont{
+    font-size: 16px;
+    font-family: 'Inter';
+    font-weight: 300;
+    line-height: 19.5px;    
+}
+.right-cont{
+    display: flex;
+    gap:24px;
+}
