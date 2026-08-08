@@ -42,6 +42,7 @@ nav a{
     font-size: 16px;
     color:#575757;
     font-weight: 500;
+    font-family: 'Inter';
     
 } 
  header button{
@@ -55,6 +56,7 @@ nav a{
     font-weight: bold;
     font-size:16px;
     cursor: pointer;
+    font-family: 'Inter';
 } 
 .banner{
     height:786px;
@@ -385,6 +387,149 @@ html{
     line-height: 21px;
     font-family: 'Inter';
     border: 1px solid #0D1B2A; 
+  
+}
+.developer{
+    height:735px;
+    max-width: 1551px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-   
+}
+.dev-container{
+    height: 647px;
+    width: 1160px;
+    background-color:#F8FAFF ;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.dev-subcont{
+    height:584px;
+    width: 1080px;
+
+}
+.dev-head{
+    width:1080px;
+    height:162px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: center;
+}
+.dev-body{
+    width:1080px;
+    height:422px;  
+}
+.dev-tag{
+    display: inline-flex;
+    gap:6.5px;
+    align-items: center;
+    font-family: 'Inter';
+    border:2px solid #BFDBFE;
+    color:#2563EB;
+    font-weight:600 ;
+    font-size:14px ;
+    border-radius: 100px;
+    padding:8px 25px;
+    letter-spacing: 0.6px;
+}
+.dev-tag::before{
+    content:"";
+    width: 7px;
+    height: 7px;
+    background: #2563eb;
+    border-radius: 50%;
+
+}
+.dev-h1{
+    font-family: 'Inter';
+    font-size: 48px;
+    font-weight: 700;   
+    line-height: 54px; 
+    color:#111827;
+}
+.dev-des{
+    font-family: 'Inter';
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 25px;
+    color:#6B7280;
+    text-align: center;
+}
+.dev-grids{
+    height:296px;
+    width:1080px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.dev-card{
+    height:130px;
+    width: 532px;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 54px 1fr;
+    align-items: center;
+    gap:20px;
+    border: 1px solid #d1d5db;
+    padding:24px 28px;
+
+}
+.playground,
+.hackathon{
+    transform:translateY(20px)
+}
+.startup,
+.career{
+    transform:translateY(16px)
+}
+.hackathon,
+.career{
+    margin-left:4px;
+}
+
+.dev-card img{
+    height:60px;
+    width: 60px;
+    object-fit: contain;
+    margin-top: -20px;
+}
+
+
+.dev-card-text h3{
+    font-size: 19px;
+    line-height: 28px;
+    font-weight: 700;
+    font-family: 'Inter';
+}
+.dev-card-text p{
+    font-size: 15px;
+    line-height:23px;
+    font-weight: 300;
+    color:#6B7280;
+    font-family: 'Inter';
+    margin-top: 5px;
+}
+.dev-footer{
+    height:125px;
+    width: 1080px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.dev-footer button{
+    border-style: none;
+    max-width: 288px;
+    min-height:52px;
+    background-color: #2563EB;
+    border-radius: 12px;
+    font-size:18px;
+    color:#FFFFFF;
+    font-weight: 700;
+    letter-spacing: 0.15px;
+    line-height: 24px;
+    font-family: 'Inter';
+    padding:20px 30px;
 }
